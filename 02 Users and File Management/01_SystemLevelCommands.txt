@@ -1,0 +1,14 @@
+1) uname
+2) uptime:- system kbse start hai
+3) date
+4) who, whoami:- give info about users
+5) which:- used to find location of any package
+    ex:- which python:- user/bin/...
+6) id:- give info about users and groups id
+7) sudo:- it is a group (check using id command) that can do anything (administrator)
+    sudo shutdown:- to shutdown the system
+    sudo reboot
+9) apt:- application package manager (like app store in mac)
+    a) sudo apt install docker.io:- not available because this finds docker.io in the current system
+    sudo apt-get install docker.io:- this will download from internet
+    b) sudo apt-get update:- to update system

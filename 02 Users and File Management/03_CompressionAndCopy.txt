@@ -1,0 +1,7 @@
+Compression Commands
+1) zip -r file.zip <directory>:- zip all contents inside directory into file.zip
+2) unzip file.zip
+
+Copy commands
+1) scp
+2) rsync

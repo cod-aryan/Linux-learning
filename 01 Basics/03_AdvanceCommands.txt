@@ -1,0 +1,21 @@
+1) date:- today date
+2) cat <file_name>:- to view content inside file
+3) echo "hello world" > <file_name>:- write 'hello world' inside file_name
+4) head <file_name>:- to see top 10 lines of file
+    head -n <no_of_lines> <file_name>:- to see top <no_of_lines>
+5) tail <file_name>:- to see last 10 lines of file
+    tail -n <no_of_lines> <file_name>:- to see last <no_of_lines>
+6) tail -f <file_name>:- to continue to watch last lines (user for log files)
+7) cp <file_name> <directory>:- copy file to directory
+    cp -r <directory1> <directory2>:- to copy all files inside directory1 to directory2 ('r' flag is used to recursevely)
+8) for move use 'mv' same as cp, it is also used to rename folder
+9) wc <file_name>:- word count, no_of_lines no_of_words no_of_bytes
+10) ln <file_name> <hardlinkfile>:- to create shortcut for file_name to hardlinkfile (any name)
+    ln -s <file_name> <softlinkfile>
+
+    difference between hard and soft link is if main file deleted then soft link also deleted but hard link not!
+11) cut -b 1:10 <file_name>:- this will give slice the content of file_name from 1 to 10
+12) vim <file_name>:- opens vim editor to edit file
+    press 'i' to enter insert mode
+    press 'esc' to exit insert mode
+    then type ':wq' and press 'Enter' to exit vim editor

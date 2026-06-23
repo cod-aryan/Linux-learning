@@ -1,0 +1,7 @@
+sudo - superuser do (like administrator in windows)
+apt - application package manager (like app store in mac)
+
+commands ke beech me jo kabhi kabhi - krke likhte hai unhe 'flags' kehte hai, jaise:-
+    rm -r <directoy>:- remover all files inside directory recursevely,
+    means all files deleted hence this directory also deleted.
+

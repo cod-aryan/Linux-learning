@@ -1,0 +1,8 @@
+1) ssh:- secure shell, to connect any other linux server generally at port 22 remotely.
+2) df:- to view disk usage
+3) top:- user to see task manager type view in shell
+4) kill -9 <pid>:- to kill particular process
+5) free -h:- used to view memory used, available and more details
+6) vmstat:- virtual memory statistics (give all details about virtual memory)
+7) nohup <any_command>:- this will save logs of <any_command> by creating a file nohup.out
+    ex:- nohup free -h

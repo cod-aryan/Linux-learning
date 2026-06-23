@@ -1,0 +1,7 @@
+1) ls:- list
+    ls -l:- for more detail
+    ls -a:- to view hidden file as well
+2) cd:- change directory
+3) pwd:- present working directory
+4) touch <file_name>:- create file
+5) rm <file_name>:- remove file

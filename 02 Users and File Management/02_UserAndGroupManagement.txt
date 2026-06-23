@@ -1,0 +1,9 @@
+1) sudo useradd -m <user_name>:- to add new user (/home/<user_name>)
+2) sudo passwd <user_name>:- to set password of user
+3) su <user_name>:- switch user
+4) sudo userdel -r <user_name>:- to remove user
+5) sudo groupadd <group_name>:- to add group
+6) sudo gpasswd -a <user_name> <group_name>:- add user to group
+    -M:- used to add multple users seperated by comma
+7) cat /etc/group:- to see all groups
+8) sudo groupdel <group_name>:- to delete group
